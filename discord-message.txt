@@ -1,8 +1,0 @@
-**AFK Proxy Add-ons**
-Extra features for AFK Proxy. Drop the .jar in AFK Proxy's `addons` folder (not your mods folder) and restart AFK Proxy; each one gets its own tab.
-- **Baritone**: runs a Baritone client for each account, no window, through the viewer.
-- **Boost**: the PyraKits money loop (/reroll, smelt, coins, trash) on every account.
-- **Movement**: move lots of accounts at once (walk scripts, go to a spot/player/coords, stop).
-- **Top 250 balances**: your bots read /baa pages 1-25 and save the top 250 balances to a text file.
-- **Add-on Template**: make your own add-on (Java).
-Needs AFK Proxy 2026.12.16+. README has the details.
