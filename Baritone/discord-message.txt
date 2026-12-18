@@ -1,0 +1,3 @@
+**Baritone** (AFK Proxy add-on)
+Runs a Baritone client for each account with no window, through AFK Proxy's viewer, so bots can mine and walk with Baritone and go back to AFK after.
+Needs: AFK Proxy 2026.12.16+, Modrinth app with Minecraft 26.2 + Fabric, the Baritone Fork. Drop the jar in AFK Proxy's addons folder, README has the details.

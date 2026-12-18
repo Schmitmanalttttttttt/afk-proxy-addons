@@ -1,0 +1,3 @@
+**Movement** (AFK Proxy add-on)
+Move lots of accounts at once from one tab: walk scripts (forward 10s, turn 90, loop...), go to a spot, player or coordinates, save spots, stop, drop items.
+Needs: AFK Proxy 2026.12.16+. Drop the jar in AFK Proxy's addons folder, README has the details.

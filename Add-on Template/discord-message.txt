@@ -1,0 +1,3 @@
+**Add-on Template** (AFK Proxy)
+Source code for making your own AFK Proxy add-on in Java: a script for the AFK scripts tab and a tab of its own. Build with build.bat, README has the steps.
+Needs: Java 21 JDK.

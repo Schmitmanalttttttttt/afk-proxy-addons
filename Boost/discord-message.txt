@@ -1,0 +1,3 @@
+**Boost** (AFK Proxy add-on)
+Runs the PyraKits money loop on every account: /reroll, smelt the gear, use the coins, trash the rest, repeat. Every timing and command is a setting; can pay the money or gems to one player.
+Needs: AFK Proxy 2026.12.16+. Drop the jar in AFK Proxy's addons folder, README has the details.
